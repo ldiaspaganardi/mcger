@@ -1,0 +1,63 @@
+MCGER rodada sobra rotativa - horizonte + camada externa
+==============================================================
+
+[1] ISCO prograde: energia e momento angular engolidos
+    a*   r_h/M  r_ph/M  r_isco/M   E_isco  eta=1-E  L_isco/M  T_orb_isco/M
+ 0.000   2.000   3.000    6.0000   0.9428   0.0572    3.4641         92.34
+ 0.900   1.436   1.558    2.3209   0.8442   0.1558    2.0998         27.87
+ 0.998   1.063   1.074    1.2370   0.6790   0.3210    1.3918         14.91
+
+Fracao do momento angular especifico que precisa ser transportada para fora (fica na sobra/disco) para a materia espiralar de r0 ate a ISCO: 1 - L_isco/L(r0)
+  a*=0.000 r0=     10M  L(r0)=   3.780M  fica fora=  8.35%  engolido= 91.65%
+  a*=0.000 r0=    100M  L(r0)=  10.153M  fica fora= 65.88%  engolido= 34.12%
+  a*=0.000 r0=   1000M  L(r0)=  31.670M  fica fora= 89.06%  engolido= 10.94%
+  a*=0.900 r0=     10M  L(r0)=   3.457M  fica fora= 39.27%  engolido= 60.73%
+  a*=0.900 r0=    100M  L(r0)=  10.127M  fica fora= 79.26%  engolido= 20.74%
+  a*=0.900 r0=   1000M  L(r0)=  31.668M  fica fora= 93.37%  engolido=  6.63%
+  a*=0.998 r0=     10M  L(r0)=   3.428M  fica fora= 59.39%  engolido= 40.61%
+  a*=0.998 r0=    100M  L(r0)=  10.124M  fica fora= 86.25%  engolido= 13.75%
+  a*=0.998 r0=   1000M  L(r0)=  31.667M  fica fora= 95.60%  engolido=  4.40%
+
+Limiar de queda direta: materia com momento angular especifico j > L_isco nao cai direto; fica fora (disco/sobra) ate transporte remover J. j_crit = L_isco acima.
+Eficiencia radiativa maxima do disco fino = eta acima (5,7% Schwarzschild; ~15,6% a*=0,9; ~32% a*=0,998). Spin de equilibrio por captura de fotons ~0,998 (Thorne).
+
+[2] Camada rotativa entre esfera de fotons e ISCO
+ATENCAO geometrica: dentro da ISCO nao ha orbitas circulares estaveis; entre r_ph e r_isco a materia geodesica esta em queda (plunge), nao em camada kepleriana persistente.
+  a*=0.000: largura da faixa r_isco-r_ph = 3.000M  (r_ph=3.000M, r_isco=6.000M, r_h=2.000M)
+  a*=0.900: largura da faixa r_isco-r_ph = 0.763M  (r_ph=1.558M, r_isco=2.321M, r_h=1.436M)
+  a*=0.998: largura da faixa r_isco-r_ph = 0.163M  (r_ph=1.074M, r_isco=1.237M, r_h=1.063M)
+
+Sgr A*: M=4.3e+06 Msun, M_tempo=21.18 s, Mc^2=7.685e+60 erg, L_Edd=5.418e+44 erg/s, L_obs assumida=1e+36 erg/s (L/L_Edd=1.85e-09)
+  a*=0.000 eta=0.057: Mdot p/ sustentar L_obs = 1.945e+16 g/s = 3.088e-10 Msun/ano
+  a*=0.900 eta=0.156: Mdot p/ sustentar L_obs = 7.144e+15 g/s = 1.134e-10 Msun/ano
+  a*=0.998 eta=0.321: Mdot p/ sustentar L_obs = 3.466e+15 g/s = 5.501e-11 Msun/ano
+  camada f=1e-09 M: E=7.685e+51 erg; a L_obs duraria 2.435e+08 anos se 100% convertida em luz (1% -> 2.435e+06 anos)
+  camada f=1e-06 M: E=7.685e+54 erg; a L_obs duraria 2.435e+11 anos se 100% convertida em luz (1% -> 2.435e+09 anos)
+  camada f=1e-04 M: E=7.685e+56 erg; a L_obs duraria 2.435e+13 anos se 100% convertida em luz (1% -> 2.435e+11 anos)
+  camada f=1e-02 M: E=7.685e+58 erg; a L_obs duraria 2.435e+15 anos se 100% convertida em luz (1% -> 2.435e+13 anos)
+  a*=0.000: p/ gerar L_obs convertendo fracao eps da camada por periodo orbital da ISCO (1956 s): eps*f = 2.545e-22
+  a*=0.900: p/ gerar L_obs convertendo fracao eps da camada por periodo orbital da ISCO (590.3 s): eps*f = 7.682e-23
+
+M87*: M=6.5e+09 Msun, M_tempo=3.202e+04 s, Mc^2=1.162e+64 erg, L_Edd=8.19e+47 erg/s, L_obs assumida=1e+42 erg/s (L/L_Edd=1.22e-06)
+  a*=0.000 eta=0.057: Mdot p/ sustentar L_obs = 1.945e+22 g/s = 0.0003088 Msun/ano
+  a*=0.900 eta=0.156: Mdot p/ sustentar L_obs = 7.144e+21 g/s = 0.0001134 Msun/ano
+  a*=0.998 eta=0.321: Mdot p/ sustentar L_obs = 3.466e+21 g/s = 5.501e-05 Msun/ano
+  camada f=1e-09 M: E=1.162e+55 erg; a L_obs duraria 3.681e+05 anos se 100% convertida em luz (1% -> 3681 anos)
+  camada f=1e-06 M: E=1.162e+58 erg; a L_obs duraria 3.681e+08 anos se 100% convertida em luz (1% -> 3.681e+06 anos)
+  camada f=1e-04 M: E=1.162e+60 erg; a L_obs duraria 3.681e+10 anos se 100% convertida em luz (1% -> 3.681e+08 anos)
+  camada f=1e-02 M: E=1.162e+62 erg; a L_obs duraria 3.681e+12 anos se 100% convertida em luz (1% -> 3.681e+10 anos)
+  a*=0.000: p/ gerar L_obs convertendo fracao eps da camada por periodo orbital da ISCO (2.957e+06 s): eps*f = 2.545e-16
+  a*=0.900: p/ gerar L_obs convertendo fracao eps da camada por periodo orbital da ISCO (8.923e+05 s): eps*f = 7.682e-17
+
+[3] Tempo de vida da sobra sem reposicao
+  a*=0.000: queda 0,99*r_isco->horizonte tempo proprio ~279.87M = 5928 s p/ Sgr A* (tempo coordenado diverge no horizonte)
+  a*=0.900: queda 0,99*r_isco->horizonte tempo proprio ~66.12M = 1401 s p/ Sgr A* (tempo coordenado diverge no horizonte)
+  a*=0.998: queda 0,99*r_isco->horizonte tempo proprio ~23.34M = 494.4 s p/ Sgr A* (tempo coordenado diverge no horizonte)
+Tempo viscoso na ISCO (reservatorio do disco, nao da faixa de plunge): t_visc ~ alpha^-1 (H/R)^-2 Omega^-1
+  a*=0.000 alpha=0.1 H/R=0.3: t_visc=1633M = 9.608 h p/ Sgr A*
+  a*=0.000 alpha=0.1 H/R=0.1: t_visc=1.47e+04M = 86.47 h p/ Sgr A*
+  a*=0.000 alpha=0.01 H/R=0.1: t_visc=1.47e+05M = 864.7 h p/ Sgr A*
+  a*=0.900 alpha=0.1 H/R=0.3: t_visc=492.9M = 2.9 h p/ Sgr A*
+  a*=0.900 alpha=0.1 H/R=0.1: t_visc=4436M = 26.1 h p/ Sgr A*
+  a*=0.900 alpha=0.01 H/R=0.1: t_visc=4.436e+04M = 261 h p/ Sgr A*
+Drenagem radiativa do reservatorio: ver [2] - mesmo f=1e-9 M sustentaria L_obs do Sgr A* por ~1e8 anos a 100% de conversao. Logo o gargalo NAO e energia guardada; e acoplamento/conversao e reposicao contra a queda.

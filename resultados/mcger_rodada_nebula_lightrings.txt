@@ -1,0 +1,8 @@
+finite shells analysed: 90
+with interior (stable) light ring: 90
+ultracompact C>=0.85: 70, all with stable LR: True
+all shells: stable-LR position in shell 0.393-0.691 of thickness; well depth dh 0.2319-0.2616; b_stable/b_crit 1.261-1.299
+C>=0.85: stable-LR position in shell 0.620-0.691 of thickness; well depth dh 0.2507-0.2616; b_stable/b_crit 1.285-1.299
+representative C~0.85: {'alpha': 3162.27766, 'k': 0, 'l': 1, 'R': 1.191276, 'M': 0.507414, 'C': 0.851883, 'thickness_fraction': 0.160564, 'n_lr_interior': 1, 'x_stable': 1.119717, 'frac_in_shell': 0.625886, 'x_stable_over_M': 2.206713, 'h_min': -1.221435, 'h_unstable': -0.969491, 'well_depth': 0.251944, 'b_stable_over_b_crit': 1.286524, 'omega_stable_M': 0.149589, 'period_stable_over_M': 42.002951}
+max C: {'alpha': 10000000000.0, 'k': 0, 'l': 0, 'R': 1.000142, 'M': 0.444495, 'C': 0.888864, 'thickness_fraction': 0.000142, 'n_lr_interior': 1, 'x_stable': 1.000095, 'frac_in_shell': 0.669835, 'x_stable_over_M': 2.249957, 'h_min': -1.098716, 'h_unstable': -0.837102, 'well_depth': 0.261614, 'b_stable_over_b_crit': 1.299025, 'omega_stable_M': 0.14815, 'period_stable_over_M': 42.411061}
+Geodesic trapping only: no radial Vlasov stability, no time evolution, no collisions, no rotation.

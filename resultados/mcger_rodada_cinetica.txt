@@ -1,0 +1,7 @@
+total 138 statuses {'extended': 48, 'shell': 90}
+shell with exterior barrier 90 C>=.85 70
+best {'alpha': np.float64(10000000000.0), 'k': 0, 'l': 0, 'status': 'shell', 'R': np.float64(1.0001415607791544), 'M': np.float64(0.44449528980244346), 'C_surface': np.float64(0.8888647512181416), 'C_max': np.float64(0.8888647512181416), 'thickness_fraction': np.float64(0.00014154074253659713), 'pr_rho_max': np.float64(2.8853674713269816e-05), 'pt_rho_max': np.float64(0.49999999999999994), 'barrier': True, 'escape_flux': np.float64(0.5926891367211214), 'redshift_factor': np.float64(0.33336953787330126)}
+refined {'alpha': np.float64(10000000000.0), 'k': 0, 'l': 0, 'status': 'shell', 'R': np.float64(1.000141560856516), 'M': np.float64(0.44449512872040814), 'C_surface': np.float64(0.888864429030916), 'C_max': np.float64(0.888864429030916), 'thickness_fraction': np.float64(0.00014154081987637163), 'pr_rho_max': np.float64(2.8853718220226493e-05), 'pt_rho_max': np.float64(0.4999999980000004), 'barrier': True, 'escape_flux': np.float64(0.5926904252938806), 'redshift_factor': np.float64(0.3333700211013042)}
+minimum surface compactness 0.6801590485247616
+maximum radial pressure / density 0.07012025961387994
+No net angular momentum, no stability, no collisions, no magnetic fields; escape flux hypothetical surface, not actual shell luminosity.
