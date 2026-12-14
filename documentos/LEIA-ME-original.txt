@@ -1,0 +1,15 @@
+MCGER — Projeto de pesquisa, versão 1.0
+11/12/2026
+
+Arquivos:
+- projeto_confinamento_energia_rotacional.pdf: consolidação do projeto.
+- modelo_gravitacional.py: TOV e desvio de raios no núcleo transparente.
+- testes_gravidade_rotacao.py: camada de fótons, escape, Kerr, Hayward, Hawking e balanço energético.
+- resultados_modelo_anterior.txt e resultados_gravidade_rotacao.txt: registros de saída anteriores, preservados sem edição.
+
+Reprodução local (Python 3):
+python -m pip install numpy scipy
+python modelo_gravitacional.py > nova_saida_modelo.txt
+python testes_gravidade_rotacao.py > nova_saida_testes.txt
+
+Os scripts são modelos reduzidos. Não incluem um solver acoplado de Einstein-Vlasov rotativo, colisões de fótons ou jatos. Não há prova de estabilidade global. As saídas foram inspecionadas durante a compilação, mas não foram reexecutadas nesta etapa de documentação.
